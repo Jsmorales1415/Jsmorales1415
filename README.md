@@ -1,9 +1,8 @@
-- 👋 Hi, I’m @Jsmorales1415
-- 👀 I’m interested in software development
-- 🌱 I’m currently learning LLM, AI-First development, Cloud deployment, and distributed systems.
-- 📫 How to reach me, email: jsmorales1415@gmail.com
+### Hi, I'm Jhon Sergio Morales 👋
 
-<!---
-Jsmorales1415/Jsmorales1415 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Senior Full-Stack Developer & Tech Lead with 8+ years of experience building scalable web, mobile, and cloud systems across **Flutter, React / Next.js, Node.js, and .NET** on **AWS and GCP**.
+
+- 🔭 **What I build:** Cross-platform mobile/web apps, cloud-native systems, and clean, maintainable architectures.
+- 🌱 **Currently exploring:** LLMs, AI-first development, cloud deployment, and distributed systems.
+- 💬 **Open to:** Technical leadership, full-stack/mobile architecture, and interesting engineering collaborations.
+- 📫 **Reach me:** [jsmorales1415@gmail.com](mailto:jsmorales1415@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jhon-sergio-morales-montoya-753a5b218/)
